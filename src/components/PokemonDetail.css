@@ -1,0 +1,37 @@
+.detail-card { background:var(--dark); border-radius:20px; border:1px solid var(--border); overflow:hidden; animation:fadeIn 0.3s ease; }
+.detail-accent-bar { height:4px; background:var(--accent,var(--gray)); width:100%; }
+.detail-card--empty,.detail-card--error { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:440px; gap:16px; }
+.detail-empty { display:flex; flex-direction:column; align-items:center; gap:24px; padding:40px; }
+.empty-text { color:var(--gray); font-size:14px; font-weight:600; text-align:center; }
+.empty-ball { width:100px; height:100px; border-radius:50%; border:4px solid var(--border); overflow:hidden; position:relative; opacity:0.4; }
+.empty-ball-top { position:absolute; top:0; left:0; right:0; height:50%; background:var(--gray); }
+.empty-ball-mid { position:absolute; top:calc(50% - 4px); left:0; right:0; height:8px; background:var(--dark); z-index:2; }
+.empty-ball-btn { position:absolute; top:50%; left:50%; width:24px; height:24px; background:var(--panel); border-radius:50%; border:3px solid var(--border); transform:translate(-50%,-50%); z-index:3; }
+.empty-ball-bottom { position:absolute; bottom:0; left:0; right:0; height:50%; background:var(--panel); }
+.detail-loading { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:400px; gap:20px; color:var(--gray); }
+.pokeball-spinner { width:56px; height:56px; border-radius:50%; background:linear-gradient(180deg,var(--red) 50%,white 50%); border:4px solid var(--gray); animation:spin 0.8s linear infinite; position:relative; }
+.pokeball-spinner::after { content:''; position:absolute; top:50%; left:50%; width:14px; height:14px; background:white; border-radius:50%; border:2px solid var(--gray); transform:translate(-50%,-50%); }
+.detail-header { display:flex; align-items:flex-start; justify-content:space-between; padding:24px 28px 16px; gap:16px; }
+.detail-header-text { display:flex; flex-direction:column; gap:6px; }
+.detail-id { font-family:'Press Start 2P',monospace; font-size:11px; color:var(--gray); }
+.detail-name { font-size:clamp(24px,5vw,36px); font-weight:800; text-transform:capitalize; color:var(--white); letter-spacing:-0.5px; }
+.detail-types { display:flex; gap:8px; flex-wrap:wrap; margin-top:4px; }
+.type-badge { padding:4px 14px; border-radius:20px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:white; text-shadow:0 1px 2px rgba(0,0,0,0.4); }
+.detail-sprite-wrap { flex-shrink:0; }
+.detail-sprite { width:clamp(100px,18vw,160px); height:clamp(100px,18vw,160px); object-fit:contain; filter:drop-shadow(0 4px 16px rgba(0,0,0,0.5)); animation:fadeIn 0.4s ease; }
+.detail-sprite-missing { width:120px; height:120px; display:flex; align-items:center; justify-content:center; font-size:48px; color:var(--gray); background:var(--panel); border-radius:12px; }
+.detail-section { padding:16px 28px; border-top:1px solid var(--border); animation:slideIn 0.3s ease; }
+.section-title { font-size:10px; text-transform:uppercase; letter-spacing:2px; color:var(--accent,var(--gray)); font-weight:700; margin-bottom:14px; }
+.abilities-grid { display:flex; flex-wrap:wrap; gap:8px; }
+.ability-chip { padding:6px 16px; background:var(--card-bg); border:1px solid var(--border); border-radius:20px; font-size:13px; font-weight:700; text-transform:capitalize; color:var(--white); display:flex; align-items:center; gap:8px; }
+.ability-chip--hidden { border-style:dashed; opacity:0.75; }
+.hidden-label { font-size:9px; background:var(--panel); padding:2px 6px; border-radius:10px; color:var(--gray); font-weight:700; text-transform:uppercase; }
+.stats-list { display:flex; flex-direction:column; gap:10px; padding-bottom:8px; }
+.stat-row { display:grid; grid-template-columns:56px 36px 1fr; align-items:center; gap:12px; }
+.stat-label { font-size:10px; font-weight:700; color:var(--gray); text-transform:uppercase; letter-spacing:0.5px; }
+.stat-value { font-size:13px; font-weight:800; color:var(--white); text-align:right; }
+.stat-track { height:8px; background:var(--panel); border-radius:4px; overflow:hidden; }
+.stat-fill { height:100%; border-radius:4px; width:var(--w); animation:bounceStat 0.8s cubic-bezier(0.4,0,0.2,1) both; }
+.detail-card--error { color:var(--red-light); text-align:center; gap:12px; }
+.detail-card--error .error-icon { font-size:40px; }
+.detail-card--error p { font-weight:700; padding:0 40px; }
